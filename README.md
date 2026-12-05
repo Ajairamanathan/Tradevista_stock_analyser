@@ -2,7 +2,7 @@
 
 A responsive, dark market-analysis terminal built with Next.js 14, React 18 and TypeScript. NEXUS is an engineering/demo screener backed by **synthetic financial data**. It is not connected to an exchange or brokerage and is not suitable for investment decisions.
 
-Deploument link : http://127.0.0.1:3000/
+Deploument link : https://tradevista-ajair.netlify.app/
 
 ## Features
 
